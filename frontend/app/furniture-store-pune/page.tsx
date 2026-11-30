@@ -20,6 +20,8 @@ export const metadata: Metadata = {
     "home furniture Pune",
     "luxury sofa Pune",
     "designer dining table Pune",
+    "sofa cum bed with storage Pune",
+    "L shape sofa cum bed Pune",
   ],
   openGraph: {
     ...baseOpenGraph,
@@ -34,6 +36,10 @@ export const metadata: Metadata = {
 };
 
 const FAQ_ITEMS = [
+  {
+    q: "Do you make sofa cum beds with storage for Pune homes?",
+    a: "Yes. We build L shape and straight sofa cum beds with lift-up storage in our own workshop, sized to your room and made in the fabric you choose. Send your wall lengths on WhatsApp and we will reply with designs and a price.",
+  },
   {
     q: "Do you deliver furniture across Pune?",
     a: "Yes — we deliver across all of Pune including Koregaon Park, Aundh, Baner, Viman Nagar, Kothrud, Hadapsar, Hinjewadi, and surrounding areas. Most orders are delivered and installed within 4–6 weeks of order confirmation.",
@@ -171,6 +177,48 @@ export default async function PunePage() {
           </div>
         </section>
       )}
+
+      {/* ── Sofa cum bed (rising Pune search) ─────────────────────────────── */}
+      <section className="section-pad bg-[#F5EFE4]">
+        <div className="max-w-[1100px] mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div>
+            <p className="eyebrow mb-3">Made to Your Room Size</p>
+            <h2 className="font-serif text-[2rem] lg:text-[2.6rem] font-light text-[#3D2B1F] leading-tight mb-5">
+              Sofa Cum Bed with Storage for Pune Homes
+            </h2>
+            <p className="font-sans text-sm text-[#8B7D6E] leading-relaxed font-light mb-8">
+              A sofa by day, a full bed at night, with lift-up storage underneath. We build each one in our own
+              workshop to fit your wall lengths, left or right corner, in the fabric you choose. Not a flat-pack
+              standard size.
+            </p>
+            <div className="flex flex-wrap items-center gap-4">
+              <a
+                href="https://wa.me/919892410488?text=Hi%2C%20I%27m%20looking%20for%20a%20sofa%20cum%20bed%20with%20storage%20for%20my%20Pune%20home.%20My%20room%20size%20is%3A"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-outline-dark"
+              >
+                <span>Send Room Size on WhatsApp</span>
+              </a>
+              <Link href="/l-shape-sofa-cum-bed-mumbai" className="font-sans text-sm text-[#9C7B4A] underline underline-offset-4 font-light">
+                How our L shape sofa cum bed works
+              </Link>
+            </div>
+          </div>
+          <ul className="divide-y divide-[rgba(61,43,31,0.1)] border-y border-[rgba(61,43,31,0.1)]">
+            {[
+              ["Sized to your room", "Built to your measurements, so it fits a Baner 2BHK or a Wakad 1BHK without gaps."],
+              ["Bed and storage in one", "Pull-out bed for guests, and a lift-up base for bedding and suitcases."],
+              ["Solid build", "Made and checked on our workshop floor, where we have been making furniture since 2004."],
+            ].map(([t, b]) => (
+              <li key={t} className="py-5">
+                <p className="font-serif text-[1.15rem] text-[#3D2B1F] font-light mb-1">{t}</p>
+                <p className="font-sans text-sm text-[#8B7D6E] font-light leading-relaxed">{b}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       {/* ── Why IDF in Pune ───────────────────────────────────────────────── */}
       <section
