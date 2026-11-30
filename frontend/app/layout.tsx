@@ -75,6 +75,10 @@ export const metadata: Metadata = {
     index:  true,
     follow: true,
   },
+  // Google Search Console ownership check (public value, safe to commit).
+  verification: {
+    google: "sJj_iv6pM8L7VThSuZL3zAqDcSK4IMWKgi7pbncG5Xk",
+  },
   icons: {
     icon:     [{ url: "/logo3.svg", type: "image/svg+xml" }],
     shortcut: "/logo3.svg",
