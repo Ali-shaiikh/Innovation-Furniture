@@ -40,7 +40,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "What is the starting price for luxury sofas in Mumbai?",
-    a: "Our designer sofas start from ₹44,900. Each piece is crafted to order with your choice of fabric, finish, and size. Prices include delivery and basic installation within Mumbai.",
+    a: "Our designer sofas start from ₹68,000. Each piece is crafted to order with your choice of fabric, finish, and size. Prices include delivery and basic installation within Mumbai.",
   },
   {
     q: "Can I customise furniture for my Mumbai home?",
@@ -48,7 +48,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Do you have a furniture showroom in Mumbai?",
-    a: "We operate on a consultation-first model, allowing us to pass on the showroom savings to you. Book a free virtual consultation or request swatches to be couriered to your Mumbai address.",
+    a: "Yes. We have five showrooms: Mira Road, Kandivali, Vashi, Virar and Kharghar, plus our own workshop. Visit any of them to see and sit on our pieces, or message us on WhatsApp to book a visit.",
   },
   {
     q: "What types of furniture do you offer for Mumbai homes?",
@@ -72,8 +72,8 @@ const WHY_ITEMS = [
     body: "We ship to every corner of Mumbai and the MMR — from Colaba to Virar, Thane to Navi Mumbai.",
   },
   {
-    title: "No Showroom Markup",
-    body: "By skipping the showroom, we pass those savings directly to you — luxury quality at honest prices.",
+    title: "Five Showrooms, Own Workshop",
+    body: "See our pieces in person at Mira Road, Kandivali, Vashi, Virar or Kharghar. We make them in our own workshop, so there is no middleman markup.",
   },
   {
     title: "Made to Order",

@@ -72,8 +72,8 @@ const WHY_ITEMS = [
     body: "We ship to every Pune neighbourhood — Koregaon Park to Kothrud, Baner to Hadapsar — with white-glove installation included.",
   },
   {
-    title: "No Showroom Markup",
-    body: "By skipping the showroom, we pass those savings directly to you — luxury quality at honest prices, right to your Pune home.",
+    title: "Made in Our Own Workshop",
+    body: "We build every piece in our own workshop, so there is no middleman markup. Luxury quality at honest prices, delivered to your Pune home.",
   },
   {
     title: "Crafted to Your Spec",
