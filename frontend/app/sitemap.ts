@@ -32,6 +32,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: SITE_URL },
     { url: `${SITE_URL}/furniture-store-mumbai` },
     { url: `${SITE_URL}/furniture-store-pune` },
+    { url: `${SITE_URL}/l-shape-sofa-cum-bed-mumbai` },
+    { url: `${SITE_URL}/cloud-sofa-mumbai` },
     { url: `${SITE_URL}/about` },
     { url: `${SITE_URL}/contact` },
     ...categoryUrls,
