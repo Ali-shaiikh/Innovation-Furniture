@@ -76,6 +76,28 @@ export default async function Footer() {
                 )}
               </div>
             )}
+
+            {/* City + popular-search pages — linked here so Google crawls them */}
+            <h4 className="font-sans text-[11px] tracking-[0.2em] uppercase text-[#C9A96E] mt-8 mb-4">
+              We Deliver To
+            </h4>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2">
+              {[
+                { label: "Furniture in Mumbai", href: "/furniture-store-mumbai" },
+                { label: "Furniture in Pune", href: "/furniture-store-pune" },
+                { label: "L Shape Sofa Cum Bed", href: "/l-shape-sofa-cum-bed-mumbai" },
+                { label: "Cloud Sofa", href: "/cloud-sofa-mumbai" },
+              ].map(({ label, href }) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    className="font-sans text-sm text-[rgba(245,239,228,0.55)] hover:text-[#C9A96E] transition-colors duration-300 font-light"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* ── Collections — from Strapi categories ──────────────────────── */}
