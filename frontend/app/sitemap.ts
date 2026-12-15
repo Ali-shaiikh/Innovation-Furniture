@@ -36,6 +36,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/cloud-sofa-mumbai` },
     { url: `${SITE_URL}/about` },
     { url: `${SITE_URL}/contact` },
+    { url: `${SITE_URL}/privacy-policy` },
     ...categoryUrls,
     ...productUrls,
   ];
