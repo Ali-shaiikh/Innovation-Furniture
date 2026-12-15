@@ -130,6 +130,7 @@ export default async function Footer() {
               {[
                 { label: "About Us", href: "/about" },
                 { label: "Contact",  href: "/contact" },
+                { label: "Privacy Policy", href: "/privacy-policy" },
               ].map(({ label, href }) => (
                 <li key={href}>
                   <Link
